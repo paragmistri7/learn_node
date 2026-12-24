@@ -1,0 +1,9 @@
+{
+    "turboConsoleLog.includeFilename": true,
+    "turboConsoleLog.includeLineNum": true,
+    "turboConsoleLog.insertEmptyLineBeforeLogMessage": true,
+    "turboConsoleLog.insertEmptyLineAfterLogMessage": true,
+    "turboConsoleLog.logMessagePrefix": "<<<",
+    "turboConsoleLog.logMessageSuffix": " : ",
+    "git.ignoreLimitWarning": true
+}
