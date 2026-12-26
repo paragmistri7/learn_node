@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "learn",
   "main": "index.js",
-    "type": "module",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node ./index.js"
@@ -18,7 +18,8 @@
     "chalk": "^6.0.1",
     "dayjs": "^1.11.23",
     "express": "^5.3.0",
-    "lodash": "^4.18.1"
+    "lodash": "^4.18.1",
+    "nodemon": "^3.1.14"
   },
   "devDependencies": {
     "eslint": "^10.17.0"
