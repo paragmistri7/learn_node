@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+        <% data.forEach(function(user) { %>
+            <tr>
+                <td><%= user.name %></td>
+                <td><%= user.age %></td>
+                <td><%= user.city %></td>
+                <td><a href="/edit/<%= user._id %>">Edit</a></td>
+              <td><a href="/delete/<%= user._id %>">Delete</a></td>
+            </tr>
+        <% }) %>
+    </table>
+        <tfoot>
+            <br/>
+       <button><a href="/add">Add</a></button>     
+        </tfoot>
+</body>
+</html>

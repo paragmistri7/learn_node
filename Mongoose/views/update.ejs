@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Mongoose CRUD</h1>
+    <form method="post" action="/submit/<%= data._id %>">
+      <input
+        name="name"
+        placeholder="username"
+        type="text"
+        value="<%= data.name || '' %>"
+      />
+      <br />
+      <input
+        name="city"
+        placeholder="city"
+        type="text"
+        value="<%= data.city || '' %>"
+      /><br />
+      <input
+        name="age"
+        placeholder="age"
+        type="number"
+        value="<%= data.age || '' %>"
+      /><br />
+      -<br />
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
