@@ -13,6 +13,13 @@
 
 import express from "express";
 import path from "path";
+import dotenv from "dotenv";
+
+dotenv.config();
+
+console.log(process.env.PORT);
+console.log(process.env.APP_NAME);
+console.log(process.env.DB_HOST);
 const app = express();
 
 app.use(express.static("public"));
