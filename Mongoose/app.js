@@ -2,6 +2,7 @@ import express from "express";
 import router from "./routes/userRoute.js";
 import dbConnect from "./config/db.js";
 import imageRouter from "./routes/userRouteImage.js";
+import mailRouter from "./routes/mailRoute.js";
 
 const app = express();
 
@@ -12,6 +13,7 @@ app.set("view engine", "ejs");
 
 app.use("/", router);
 app.use("/img", imageRouter);
+app.use("/mail", mailRouter);
 app.use("/uploads", express.static("uploads"));
 
 app.listen(3001, () => {

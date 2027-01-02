@@ -38,4 +38,9 @@ router.post("/submit/:id", updateUserData);
 // for delete, get method use insted of delete ,HTML not support DELETE
 router.get("/delete/:id", deleteUserData);
 
+//sen mail
+router.get("/mail", async (req, res) => {
+  res.render("mail");
+});
+
 export default router;
